@@ -8,18 +8,18 @@ Discord Clone is a social platform where users can create and join servers in wh
 
 ### 2. Server Creation and Customization [~2-3 days]
 + Users can create and own servers, which other users can then join.
-+ The owner of a server can update its icon and the channels within it.
++ The owner of a server can update its icon and invite members.
 
-### 3. Post Creation, Editing, and Deletion [~2-3 days]
+### 3. Channels within Servers [~2 days]
++ The owner of a server can create, update, and delete channels within it.
++ Members of a server can choose which channels to join based on associated roles.
+
+### 4. Post Creation, Editing, and Deletion [~2-3 days]
 + Members of a server can post messages or images to channels provided by the owner.
 + The original posters can edit their messages.
 + The original posters (and the owner of the server) can delete messages.
 
-### 4. Likes and Reactions [~1 day]
-+ Users can like and react to posts in servers.
-+ The likes will appear next to the posts as a small, colorized thumbs up.
-
-### 5. Friends List [~2 days]
+### 5. Direct Messaging [~2 days]
 + Users can connect by 'friending' each other.
 + Friends can directly message each other in separate, private channels.
 
