@@ -7,5 +7,5 @@ Discord Clone is a social platform where users can create and join servers in wh
 + Features such as creating and joining servers will require users to be signed in to verified accounts.
 ### Heroku
 + App is deployed using Heroku
-+ Learn more here https://www.heroku.com/about
++ Learn more [here](https://www.heroku.com/about)
 ### Production README
