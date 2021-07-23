@@ -9,4 +9,4 @@ Discord Clone is a social platform where users can create and join servers in wh
 + Discord Clone is reliably deployed using Heroku.
 + More about Heroku [here](https://www.heroku.com/about)!
 ### Production README
-+ A full description of Discord Clone is available in the [README]()
++ A full description of Discord Clone is available in the [README](../blob/main/README.md)
