@@ -1,4 +1,4 @@
-Welcome to the DiscordClone wiki!
+# Welcome to the DiscordClone wiki!
 
-# Table of Contents
+## Table of Contents
 + [MVP List](MVP-List)
