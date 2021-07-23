@@ -27,7 +27,8 @@
 |-----------------|----------|--------------------------------|
 | **id**          | integer  | not null, primary key          |
 | **name**        | string   | not null                       |
-| **server_id**   | integer  | not null, indexed, foreign key |
+| **private**     | boolean  | not null                       |
+| **server_id**   | integer  | indexed, foreign key           |
 | **created_at**  | datetime | not null                       |
 | **updated_at**  | datetime | not null                       |
 + server_id references servers
