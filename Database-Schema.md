@@ -1,4 +1,4 @@
-### users
+## **users**
 | column name     | datatype | details                   |
 |-----------------|----------|---------------------------|
 | id              | integer  | not null, primary key     |
@@ -12,7 +12,7 @@
 + index on email, unique: true
 + index on session_token, unique: true
 
-### servers
+## **servers**
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
@@ -22,7 +22,7 @@
 | updated_at  | datetime | not null                       |
 + owner_id references users
 
-### channels
+## **channels**
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
@@ -32,7 +32,7 @@
 | updated_at  | datetime | not null                       |
 + server_id references servers
 
-### posts
+## **posts**
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | integer  | not null, primary key          |
