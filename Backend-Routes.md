@@ -13,6 +13,6 @@
 ### `post`
 + `GET /api/posts` - returns relevant posts (filtered by `data`/`params`)
 + `GET /api/posts/:id` - returns post
-+ `POST /api/posts` - creates a chirp
-+ `PATCH /api/posts/:id` - edit a chirp
-+ `DELETE /api/posts/:id` - remove a chirp
++ `POST /api/posts` - creates a post
++ `PATCH /api/posts/:id` - edit a post
++ `DELETE /api/posts/:id` - remove a post
