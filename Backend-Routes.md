@@ -3,6 +3,11 @@
 
 # API Endpoints
 
+### `users`
++ `GET /api/users` - returns the user information`
++ `POST /api/users` - create new user
++ `DELETE /api/users/:id` - delete user
+
 ### `servers`
 + `GET /api/servers` - returns server information
 
