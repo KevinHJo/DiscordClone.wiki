@@ -1,2 +1,12 @@
 * `/`
-  + Root
+  + `Splash`
+* `/login`
+  + `SessionForm`
+* `/signup`
+  + `SessionForm`
+* `/users/:userId`
+  + `ProfileComponent`
+* `/servers/:serverId`
+  + `ServerComponent`
+  + `ChannelIndex`
+    * `ChannelComponent`
