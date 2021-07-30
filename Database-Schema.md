@@ -62,8 +62,10 @@
 | **`body`**        | string   | not null                       |
 | **`channel_id`**  | integer  | not null, foreign key          |
 | **`author_id`**   | integer  | not null, indexed, foreign key |
+| **`parent_id`**   | integer  | not null, indexed, foreign key |
 | **`created_at`**  | datetime | not null                       |
 | **`updated_at`**  | datetime | not null                       |
 + `channel_id` references `channels`
 + `author_id` references `users`
-+ index on [`:channel_id`, `:author_id`]
++ `parent_id` references `posts`
++ index on [`:channel_id`, `:author_id`, `parent_id`]
