@@ -1,4 +1,5 @@
 # HTML
 + `GET /` `StaticPagesController#root`
 # API Endpoints
-## `servers`
+### `servers`
++ `GET /api/servers` - returns server information
