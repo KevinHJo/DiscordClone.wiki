@@ -1,5 +1,5 @@
 # Welcome to the DiscordClone wiki!
-+ [Live Page](nothing)
++ [Live Page](https://discord-kevin.herokuapp.com/#/login)
 
 ### Table of Contents
 + [MVP List](MVP-List)
